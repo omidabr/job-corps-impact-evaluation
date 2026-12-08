@@ -1,0 +1,10 @@
+numpy
+pandas<3
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+patsy
+econml
+jupyter
